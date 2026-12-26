@@ -9,6 +9,15 @@ double calculateAverage(int grade1, int grade2, int grade3)
     return (grade1 + grade2 + grade3) / 3.0;
 }
 
+double calculateMin(int grade1, int grade2, int grade3)
+{
+    
+    if(grade1 < grad)
+    return (grade1 < grade2 && grade1 < grade3)  ? return grade2:
+    return (grade2 < grade1 && grade2 < grade3) ? return grade2 
+    : (grade3 < grade1 && grade3 < grade2) return grade3;
+}
+
 
 int main()
 {
