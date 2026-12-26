@@ -4,6 +4,12 @@
 #include <iostream>
 using namespace std;
 
+double calculateAverage(int grade1, int grade2, int grade3)
+{
+    return (grade1 + grade2 + grade3) / 3.0;
+}
+
+
 int main()
 {
     string studentName = "Ahmad";
