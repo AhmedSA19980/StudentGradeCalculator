@@ -18,6 +18,7 @@ double calculateMin(int grade1, int grade2, int grade3)
     : (grade3 < grade1 && grade3 < grade2) return grade3;
 }
 
+// add note 
 double calculatetotal(int grade1, int grade2, int grade3)
 {
     
