@@ -19,6 +19,7 @@ double calculateMin(int grade1, int grade2, int grade3)
 }
 
 // add note 
+// add developer
 double calculatetotal(int grade1, int grade2, int grade3)
 {
     
