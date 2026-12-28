@@ -4,6 +4,7 @@
 #include <iostream>
 using namespace std;
 
+// calc avearage in not yet compelted be carful when call it to other funcions
 double calculateAverage(int grade1, int grade2, int grade3)
 {
     return (grade1 + grade2 + grade3) / 3.0;
